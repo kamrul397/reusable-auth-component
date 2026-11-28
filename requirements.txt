@@ -1,0 +1,33 @@
+Build a Reusable Authentication UI Component
+Task: Create a fully reusable and responsive login form component that can be integrated into multiple applications.
+
+Requirements:
+
+1. Create a professional login interface with:
+- Email or username field.
+- Password field.
+- Show/hide password option.
+- Remember me checkbox.
+- Forgot password link.
+- Login button.
+- Registration link.
+2. Implement frontend validation:
+- Required field validation.
+- Email format validation.
+- Password validation.
+- Appropriate error messages.
+3. Implement UI states:
+- Loading state.
+- Successful login state.
+- Failed login state.
+- Disabled button during submission.
+4. Make the component reusable:
+- Configurable titles and labels.
+- Reusable input components.
+- Reusable validation logic.
+- Responsive design for mobile, tablet, and desktop.
+5. Organize the project into a clean, maintainable component structure.
+
+Expected outcome: A working, responsive, reusable login interface with functional frontend interactions. A real backend is not required.
+
+Evaluation: Component reusability, UI/UX, validation, responsive design, and code organization.
